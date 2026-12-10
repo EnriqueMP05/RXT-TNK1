@@ -1,7 +1,8 @@
 # RXT. TNK-1 — Monitor de nivel para tinaco
 
 <p align="center">
-  <img src="docs/fotos/tnk1-gabinete.jpg" alt="RXT. TNK-1 en su gabinete" width="600">
+  <img src="docs/fotos/instalado-cerca.jpg" alt="RXT. TNK-1 instalado en la azotea" width="380">
+  <img src="docs/fotos/instalado-azotea.jpg" alt="RXT. TNK-1 en la pared junto al tinaco, con el cable del sensor subiendo a la tapa" width="380">
 </p>
 
 <p align="center">
@@ -53,7 +54,7 @@ flowchart LR
 El esquemático completo está en [`hardware/`](hardware/).
 
 <p align="center">
-  <img src="docs/fotos/esquematico.png" alt="Esquemático de la etapa de potencia" width="700">
+  <img src="docs/fotos/esquematico-kicad.png" alt="Esquemático completo del RXT. TNK-1 en KiCad: entrada de 127 V CA con fusible y varistor, fuente HLK-PM03, XIAO ESP32-C6 y sensor AJ-SR04M" width="700">
 </p>
 
 ## Firmware
@@ -99,9 +100,11 @@ Este equipo se conecta a la red eléctrica de 127 V. Arma y prueba la etapa de p
 
 ## Fotos
 
-| Prototipo | Interior | Instalado |
+| Gabinete | Por dentro | Transductor |
 |---|---|---|
-| ![Prototipo](docs/fotos/prototipo.jpg) | ![Interior](docs/fotos/interior.jpg) | ![Instalado en la azotea](docs/fotos/instalado.jpg) |
+| ![Gabinete cerrado](docs/fotos/tnk1-gabinete.jpg) | ![Prototipo abierto](docs/fotos/prototipo.jpg) | ![Transductor ultrasónico a prueba de agua](docs/fotos/sensor.jpg) |
+| **Etapa de potencia** | **XIAO y antena** | |
+| ![Fusible, varistor y bornera](docs/fotos/potencia.jpg) | ![XIAO ESP32-C6 con antena U.FL](docs/fotos/xiao.jpg) | |
 
 ## Licencia
 
